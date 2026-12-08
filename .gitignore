@@ -1,0 +1,4 @@
+/target
+*.png
+vigie-config.json
+dist/
